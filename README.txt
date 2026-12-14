@@ -1,19 +1,20 @@
-LAGERPRO – ERWEITERTE VERSION 0.2
+LAGERPRO – VERSION 0.3
 
 Neu in dieser Version:
-- Lernfeld 1 mit sechs Lernkapiteln
-- Acht Karteikarten
-- Acht Quizfragen mit direktem Feedback und Erklärungen
-- Lokale Speicherung von Lektionen, Quiz-Bestleistung und XP
-- Einfaches Levelsystem (100 XP je Level)
-- Service-Worker-Cache-Version aktualisiert
+- Lernfeld 1 bleibt vollständig enthalten.
+- Lernfeld 2 „Güter lagern“ ist neu ausgearbeitet.
+- Je sechs Lernkapitel mit Erklärungen und Merksätzen in Lernfeld 2.
+- Acht Karteikarten zu Lernfeld 2.
+- Acht Quizfragen mit direktem Feedback und Erklärungen.
+- Lernfortschritt und Quiz-Bestleistungen werden je Lernfeld getrennt gespeichert.
+- XP und Level bleiben lokal auf dem Gerät gespeichert.
+- Service-Worker-Cache auf Version 0.3 aktualisiert.
 
-Grundlage:
-- KMK-Rahmenlehrplan für den Ausbildungsberuf Fachkraft für Lagerlogistik, Lernfeld 1 (1. Ausbildungsjahr, 80 Stunden)
-- Die Inhalte sind eigens formulierte Lerntexte und keine offiziellen IHK-Prüfungsaufgaben.
+Fachlicher Hinweis:
+Die Lerntexte sind eigens formulierte Lernhilfen und keine offiziellen IHK-Prüfungsaufgaben. Sie orientieren sich an den Themen des Lernfelds „Güter lagern“. Konkrete Lagerverfahren, Gefahrstoffanforderungen, Traglasten und Arbeitsabläufe richten sich immer nach den aktuellen Vorschriften, Herstellerangaben und betrieblichen Anweisungen.
 
-WICHTIG:
-Diese Version enthält einen ersten vollständigen Lernbereich als Muster. Die Lernfelder 2–12, umfangreiche Prüfungsfälle, Prüfungszeitsteuerung und weitere Funktionen werden in weiteren Entwicklungsschritten ergänzt. Rechtliche Einzelfälle und betriebliche Abläufe müssen mit Unterricht, aktuellen Vorschriften und betrieblichen Anweisungen abgeglichen werden.
+Installation/Update:
+Alle sechs Dateien aus diesem Paket im Stammverzeichnis (Root) des GitHub-Repositorys hochladen und die gleichnamigen Dateien ersetzen. Danach „Commit changes“ ausführen. GitHub Pages aktualisiert die Website. Falls das iPhone noch eine alte Version zeigt, Seite neu laden oder Safari kurz schließen und erneut öffnen. Der Service Worker verwendet jetzt einen neuen Cache-Namen.
 
-Installation:
-Alle Dateien im Repository-Root ersetzen und committen. Danach die GitHub-Pages-Seite neu laden. Die App benötigt HTTPS. Der lokale Lernfortschritt wird auf dem jeweiligen Gerät im Browser gespeichert.
+Offline-Hinweis:
+Die App kann nach einem erfolgreichen ersten Online-Aufruf die App-Dateien zwischenspeichern. Der Lernstand wird lokal im Browser gespeichert und nicht zwischen Geräten synchronisiert. Browserdaten nicht löschen, wenn der lokale Lernstand erhalten bleiben soll.
