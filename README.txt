@@ -19,3 +19,6 @@ Alle sechs Dateien aus diesem Paket im Stammverzeichnis (Root) des GitHub-Reposi
 
 Offline-Hinweis:
 Die App kann nach einem erfolgreichen ersten Online-Aufruf die App-Dateien zwischenspeichern. Der Lernstand wird lokal im Browser gespeichert und nicht zwischen Geräten synchronisiert. Browserdaten nicht löschen, wenn der lokale Lernstand erhalten bleiben soll.
+
+
+Version 0.5.2: Cache-Aktualisierung, damit die ausgearbeiteten Lernfelder 7 und 8 sicher aus der aktuellen app.js geladen werden. Inhalt von app.js entspricht Version 0.5.1.
