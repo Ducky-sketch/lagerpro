@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#11131a">
+  <meta name="description" content="LagerPro – dein Lernbegleiter für Fachkräfte für Lagerlogistik.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="style.css">
+  <title>LagerPro</title>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div><div class="brand">📦 LagerPro</div><div class="tagline">Dein etwas zu frecher Lernbegleiter</div></div>
+      <button class="icon-btn" id="settingsBtn" aria-label="Einstellungen">⚙️</button>
+    </header>
+    <main id="app" aria-live="polite"></main>
+    <nav class="bottom-nav">
+      <button data-tab="home" class="active">⌂<span>Start</span></button>
+      <button data-tab="fields">▤<span>Lernfelder</span></button>
+      <button data-tab="exams">✎<span>Klausuren</span></button>
+      <button data-tab="profile">◉<span>Profil</span></button>
+    </nav>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

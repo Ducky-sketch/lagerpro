@@ -1,0 +1,10 @@
+{
+  "name": "LagerPro",
+  "short_name": "LagerPro",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#11131a",
+  "theme_color": "#11131a",
+  "lang": "de",
+  "icons": []
+}
