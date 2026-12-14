@@ -13,3 +13,4 @@ input,select{width:100%;background:var(--panel2);border:1px solid var(--line);bo
 .list-item{padding:13px 0;border-bottom:1px solid var(--line)}.list-item:last-child{border:0}.pill{font-size:11px;color:var(--accent);background:#29334b;padding:5px 8px;border-radius:20px}
 @media(min-width:600px){.grid{grid-template-columns:repeat(3,1fr)}}
 .lesson-link{display:block;width:100%;text-align:left;background:transparent;color:var(--text);border:0;cursor:pointer}.lesson-text{color:var(--text);line-height:1.65}.flashcard{min-height:220px;display:flex;flex-direction:column;justify-content:center;text-align:center}.choice:disabled,.btn:disabled{opacity:.45;cursor:not-allowed}
+\n.year-label{display:block;color:var(--green)!important;font-weight:700;font-size:12px;margin:2px 0 5px}\n
