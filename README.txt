@@ -1,23 +1,19 @@
-LAGERPRO – ERSTE PROTOTYP-VERSION
+LAGERPRO – ERWEITERTE VERSION 0.2
 
-Enthalten:
-- Dunkles iPhone-freundliches Layout
-- Auswahl des Ausbildungsjahres
-- Übersicht der 12 Lernfelder
-- Profil mit Jahrgangswechsel
-- Lokale Speicherung im Browser (localStorage)
-- Grundgerüst für Offline-Caching (Service Worker)
-- Start-Dashboard und Klausurübersicht
+Neu in dieser Version:
+- Lernfeld 1 mit sechs Lernkapiteln
+- Acht Karteikarten
+- Acht Quizfragen mit direktem Feedback und Erklärungen
+- Lokale Speicherung von Lektionen, Quiz-Bestleistung und XP
+- Einfaches Levelsystem (100 XP je Level)
+- Service-Worker-Cache-Version aktualisiert
+
+Grundlage:
+- KMK-Rahmenlehrplan für den Ausbildungsberuf Fachkraft für Lagerlogistik, Lernfeld 1 (1. Ausbildungsjahr, 80 Stunden)
+- Die Inhalte sind eigens formulierte Lerntexte und keine offiziellen IHK-Prüfungsaufgaben.
 
 WICHTIG:
-Dies ist ein erster funktionsfähiger App-Rahmen, noch keine vollständige Lern-App.
-Die fachlichen Lerninhalte, Quizfragen, Zeitklausuren, Auswertungen, XP-/Levelregeln,
-Maskottchen-Grafiken und Podcast-Dateien müssen in weiteren Schritten ergänzt und geprüft werden.
+Diese Version enthält einen ersten vollständigen Lernbereich als Muster. Die Lernfelder 2–12, umfangreiche Prüfungsfälle, Prüfungszeitsteuerung und weitere Funktionen werden in weiteren Entwicklungsschritten ergänzt. Rechtliche Einzelfälle und betriebliche Abläufe müssen mit Unterricht, aktuellen Vorschriften und betrieblichen Anweisungen abgeglichen werden.
 
-INSTALLATION / OFFLINE:
-Eine PWA benötigt eine HTTPS-Adresse (oder localhost), damit der Service Worker funktioniert.
-Die Dateien auf einen HTTPS-Webhost legen. Danach auf dem iPhone in Safari öffnen:
-Teilen > Zum Home-Bildschirm.
-Einmal online laden; danach kann die App-Oberfläche offline starten.
-Lernfortschritt wird lokal auf diesem Gerät gespeichert. Browserdaten nicht löschen,
-wenn der lokale Fortschritt erhalten bleiben soll.
+Installation:
+Alle Dateien im Repository-Root ersetzen und committen. Danach die GitHub-Pages-Seite neu laden. Die App benötigt HTTPS. Der lokale Lernfortschritt wird auf dem jeweiligen Gerät im Browser gespeichert.
